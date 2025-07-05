@@ -83,7 +83,7 @@ const solarBatterySchema = new mongoose.Schema({
 const Ads = mongoose.model('Ads', adsSchema);
 const User = mongoose.model('User', userSchema);
 const SolarBattery = mongoose.model('SolarBattery', solarBatterySchema);
-import solarPackageRoutes from './solarPackageRoutes.js';
+import solarPackageRoutes from './src/routes/solarPackageRoutes.js';
 
 // Routes
 app.use('/api/solar-packages', solarPackageRoutes);
